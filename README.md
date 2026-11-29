@@ -38,13 +38,13 @@ My projects demonstrate practical implementations of DevOps principles, with an 
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### [Terraform — Automated WordPress Deployment on AWS](https://github.com/akarim74/terraform-wordpress-aws)
+### [Terraform - Automated WordPress Deployment on AWS](https://github.com/akarim74/terraform-wordpress-aws)
 
 **Terraform | AWS | EC2 | VPC | Linux | Bash**
 
@@ -58,7 +58,7 @@ Infrastructure as Code project demonstrating automated provisioning of AWS infra
 
 ---
 
-### [TrackCount — Multi-Container Application](https://github.com/akarim74/trackcount)
+### [TrackCount - Multi-Container Application](https://github.com/akarim74/trackcount)
 
 **Docker | Docker Compose | Flask | Redis | NGINX**
 
@@ -104,7 +104,7 @@ Cloud-hosted DevOps portfolio featuring global content delivery, custom DNS and 
 
 ## ⚙️ Currently Building
 
-### AWS ECS — End-to-End Container Deployment
+### AWS ECS - End-to-End Container Deployment
 
 **AWS ECS | Docker | Terraform | CI/CD**
 
