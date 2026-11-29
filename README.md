@@ -5,7 +5,7 @@
 
 # Hi, I'm Abdikarim 👋
 
-**Aspiring DevOps Engineer | Cloud Infrastructure | Automation**
+**DevOps Engineer | Cloud Infrastructure | Automation**
 
 Focused on building secure, scalable and maintainable infrastructure through cloud technologies, containerisation and automation.
 
