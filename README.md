@@ -1,6 +1,5 @@
-
 <p align="center">
-  <img src=""https://github.com/user-attachments/assets/2d28ffb9-1f5a-4580-a189-dc0748e71f29g" alt="DevOps — Build, Automate, Deploy, Scale" width="100%" />
+  <img src="https://github.com/user-attachments/assets/2d28ffb9-1f5a-4580-a189-dc0748e71f29g" alt="DevOps — Build, Automate, Deploy, Scale" width="100%" />
 </p>
 
 # Hi, I'm Abdikarim 👋
