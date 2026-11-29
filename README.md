@@ -1,15 +1,15 @@
 
 <p align="center">
-  <img src="./devops-banner.png" alt="DevOps — Build, Automate, Deploy, Scale" width="100%" />
+  <img src="./devops-banner.jpg" alt="DevOps — Build, Automate, Deploy, Scale" width="100%" />
 </p>
 
 # Hi, I'm Abdikarim 👋
 
 **Aspiring DevOps Engineer | Cloud Infrastructure | Automation**
 
-Passionate about building secure, scalable and maintainable infrastructure through cloud technologies, containerisation and automation.
+Focused on building secure, scalable and maintainable infrastructure through cloud technologies, containerisation and automation.
 
-My projects focus on practical implementations of DevOps principles, with an emphasis on infrastructure design, security, troubleshooting and operational efficiency.
+My projects demonstrate practical implementations of DevOps principles, with an emphasis on infrastructure design, security, reliability and troubleshooting.
 
 ---
 
@@ -24,6 +24,7 @@ My projects focus on practical implementations of DevOps principles, with an emp
 ### Containerisation & Networking
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
@@ -45,11 +46,11 @@ My projects focus on practical implementations of DevOps principles, with an emp
 
 Multi-container application featuring an NGINX reverse proxy, three Flask application replicas and a shared Redis data store.
 
-- Container orchestration using Docker Compose.
+- Multi-container deployment using Docker Compose.
 - Reverse proxying and load balancing.
 - Persistent data storage using Docker volumes.
 - Container networking and service discovery.
-- Build configuration troubleshooting.
+- Container build configuration troubleshooting.
 
 ---
 
