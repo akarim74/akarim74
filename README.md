@@ -1,16 +1,128 @@
-## Hi there 👋
 
-<!--
-**akarim74/akarim74** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="./devops-banner.png" alt="DevOps — Build, Automate, Deploy, Scale" width="100%" />
+</p>
 
-Here are some ideas to get you started:
+# Hi, I'm Abdikarim 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Aspiring DevOps Engineer | Cloud Infrastructure | Automation**
+
+Passionate about building secure, scalable and maintainable infrastructure through cloud technologies, containerisation and automation.
+
+My projects focus on practical implementations of DevOps principles, with an emphasis on infrastructure design, security, troubleshooting and operational efficiency.
+
+---
+
+## 🛠️ Technical Stack
+
+### Cloud & Infrastructure
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+### Containerisation & Networking
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+
+### Automation & Version Control
+
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### [TrackCount — Multi-Container Application](https://github.com/akarim74/trackcount)
+
+**Docker | Docker Compose | Flask | Redis | NGINX**
+
+Multi-container application featuring an NGINX reverse proxy, three Flask application replicas and a shared Redis data store.
+
+- Container orchestration using Docker Compose.
+- Reverse proxying and load balancing.
+- Persistent data storage using Docker volumes.
+- Container networking and service discovery.
+- Build configuration troubleshooting.
+
+---
+
+### [Serverless Student Registration API](https://github.com/akarim74/aws-serverless-registration-api)
+
+**AWS | API Gateway | Lambda | DynamoDB | IAM | CloudWatch**
+
+Serverless REST API designed to process and persist student registration data without managing underlying server infrastructure.
+
+- REST API integration with AWS Lambda.
+- Persistent data storage using DynamoDB.
+- Least-privilege IAM permissions.
+- Error handling and CloudWatch logging.
+- API endpoint testing and validation.
+
+---
+
+### [AWS Portfolio Website](https://github.com/akarim74/aws-portfolio-website)
+
+**AWS | S3 | CloudFront | Route 53 | ACM**
+
+Cloud-hosted DevOps portfolio featuring global content delivery, custom DNS and HTTPS.
+
+- Static website hosting using Amazon S3.
+- Global content delivery through CloudFront.
+- Custom subdomain delegation using Route 53.
+- TLS certificate management using ACM.
+- CDN caching and content delivery troubleshooting.
+
+**Live website:** [portfolio.akregal.com](https://portfolio.akregal.com)
+
+---
+
+### [NGINX Deployment on AWS EC2](https://github.com/akarim74/nginx-ec2-dns)
+
+**AWS | EC2 | NGINX | DNS | Linux**
+
+Cloud-hosted web server demonstrating the integration of fundamental networking concepts with AWS infrastructure.
+
+- NGINX deployment on an EC2 instance.
+- Custom domain and DNS configuration.
+- Network access control using Security Groups.
+- HTTP connectivity and DNS resolution testing.
+
+---
+
+## ⚙️ Currently Building
+
+- Automated CI/CD pipelines using GitHub Actions.
+- Container image build and publishing workflows.
+- Automated Terraform validation pipelines.
+- Infrastructure provisioning and configuration automation.
+
+---
+
+## 📚 Engineering Principles
+
+- Infrastructure as Code
+- Automation over repetitive manual processes
+- Security and least-privilege access
+- Reliability and maintainability
+- Root cause analysis and troubleshooting
+- Comprehensive technical documentation
+
+---
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-101827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.akregal.com)
+
+---
+
+<p align="center">
+  <b>Build • Automate • Deploy • Scale</b>
+</p>
