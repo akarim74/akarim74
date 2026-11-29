@@ -13,7 +13,7 @@ Focused on building secure, scalable and maintainable infrastructure through clo
 
 My projects demonstrate practical implementations of DevOps principles, with an emphasis on infrastructure design, security, reliability and troubleshooting.
 
-[![Visit My Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-6C3CE1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.akregal.com)
+[![Visit my portfolio](https://img.shields.io/badge/Visit_my_portfolio-6C3CE1?style=flat&logo=googlechrome&logoColor=white)](https://portfolio.akregal.com)
 
 ---
 
@@ -21,24 +21,24 @@ My projects demonstrate practical implementations of DevOps principles, with an 
 
 ### Cloud & Infrastructure
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=flat)
 
 ### Containerisation & Networking
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat)
+![NGINX](https://img.shields.io/badge/NGINX-009639?style=flat&logo=nginx&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-333333?style=flat&logo=flask&logoColor=white)
 
 ### Automation & Version Control
 
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat)
 
 ---
 
@@ -106,9 +106,9 @@ Cloud-hosted DevOps portfolio featuring global content delivery, custom DNS and 
 
 ### AWS ECS — End-to-End Container Deployment
 
-**AWS ECS | Fargate | Docker | Terraform | ECR | GitHub Actions**
+**AWS ECS | Docker | Terraform | CI/CD**
 
-Building an automated container deployment on AWS ECS Fargate, integrating Infrastructure as Code, CI/CD pipelines, HTTPS and custom DNS.
+Building an automated container deployment on AWS ECS, integrating Infrastructure as Code, CI/CD pipelines, HTTPS and custom DNS.
 
 **Status:** In progress
 
@@ -127,11 +127,10 @@ Building an automated container deployment on AWS ECS Fargate, integrating Infra
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 
 ---
 
 <p align="center">
   <b>Build • Automate • Deploy • Scale</b>
 </p>
-
