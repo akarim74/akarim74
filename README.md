@@ -1,17 +1,19 @@
 
 <p align="center">
-  <img src="./Banner%20for%20Linkedin.jpg" alt="All Things DevOps" width="100%" />
+  <img src="./Banner%20for%20Linkedin.jpg" alt="DevOps Portfolio" width="100%" />
 </p>
 
 <h2 align="center">Infrastructure by Design. Automation by Default.</h2>
 
 # Hi, I'm Abdikarim 👋
 
-**DevOps Engineer | Cloud Infrastructure | Automation**
+**Cloud Infrastructure | DevOps | Automation**
 
 Focused on building secure, scalable and maintainable infrastructure through cloud technologies, containerisation and automation.
 
 My projects demonstrate practical implementations of DevOps principles, with an emphasis on infrastructure design, security, reliability and troubleshooting.
+
+[![Visit My Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-6C3CE1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.akregal.com)
 
 ---
 
@@ -96,7 +98,7 @@ Cloud-hosted DevOps portfolio featuring global content delivery, custom DNS and 
 - TLS certificate management using ACM.
 - CDN caching and content delivery troubleshooting.
 
-**Live website:** [portfolio.akregal.com](https://portfolio.akregal.com)
+**Live deployment:** [portfolio.akregal.com](https://portfolio.akregal.com)
 
 ---
 
@@ -106,7 +108,7 @@ Cloud-hosted DevOps portfolio featuring global content delivery, custom DNS and 
 
 **AWS ECS | Fargate | Docker | Terraform | ECR | GitHub Actions**
 
-Building an automated container deployment on AWS ECS Fargate, integrating Infrastructure as Code, CI/CD pipelines, secure HTTPS connectivity and custom DNS.
+Building an automated container deployment on AWS ECS Fargate, integrating Infrastructure as Code, CI/CD pipelines, HTTPS and custom DNS.
 
 **Status:** In progress
 
@@ -126,7 +128,6 @@ Building an automated container deployment on AWS ECS Fargate, integrating Infra
 ## 🌐 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-101827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.akregal.com)
 
 ---
 
