@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="./Banner%20for%20Linkedin.jpg" alt="All Things DevOps" width="100%" />
 </p>
@@ -40,6 +41,20 @@ My projects demonstrate practical implementations of DevOps principles, with an 
 ---
 
 ## 🚀 Featured Projects
+
+### [Terraform — Automated WordPress Deployment on AWS](https://github.com/akarim74/terraform-wordpress-aws)
+
+**Terraform | AWS | EC2 | VPC | Linux | Bash**
+
+Infrastructure as Code project demonstrating automated provisioning of AWS infrastructure and deployment of a WordPress application.
+
+- Declarative infrastructure provisioning using Terraform.
+- Custom VPC, subnet and routing configuration.
+- Network access control using security groups.
+- Automated WordPress and database configuration.
+- Infrastructure dependency management and troubleshooting.
+
+---
 
 ### [TrackCount — Multi-Container Application](https://github.com/akarim74/trackcount)
 
@@ -85,25 +100,15 @@ Cloud-hosted DevOps portfolio featuring global content delivery, custom DNS and 
 
 ---
 
-### [NGINX Deployment on AWS EC2](https://github.com/akarim74/nginx-ec2-dns)
-
-**AWS | EC2 | NGINX | DNS | Linux**
-
-Cloud-hosted web server demonstrating the integration of fundamental networking concepts with AWS infrastructure.
-
-- NGINX deployment on an EC2 instance.
-- Custom domain and DNS configuration.
-- Network access control using Security Groups.
-- HTTP connectivity and DNS resolution testing.
-
----
-
 ## ⚙️ Currently Building
 
-- Automated CI/CD pipelines using GitHub Actions.
-- Container image build and publishing workflows.
-- Automated Terraform validation pipelines.
-- Infrastructure provisioning and configuration automation.
+### AWS ECS — End-to-End Container Deployment
+
+**AWS ECS | Fargate | Docker | Terraform | ECR | GitHub Actions**
+
+Building an automated container deployment on AWS ECS Fargate, integrating Infrastructure as Code, CI/CD pipelines, secure HTTPS connectivity and custom DNS.
+
+**Status:** In progress
 
 ---
 
@@ -128,3 +133,4 @@ Cloud-hosted web server demonstrating the integration of fundamental networking 
 <p align="center">
   <b>Build • Automate • Deploy • Scale</b>
 </p>
+
