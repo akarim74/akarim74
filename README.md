@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Banner%202.0.png" alt="All Things DevOps Banner" width="100%" />
+  <img src="./Banner%202.0.jpeg" alt="All Things DevOps Banner" width="100%" />
 </p>
 
 <h2 align="center">Infrastructure by Design. Automation by Default.</h2>
