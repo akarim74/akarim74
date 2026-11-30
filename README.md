@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./Banner%20for%20Linkedin.jpg" alt="DevOps Portfolio" width="100%" />
+  <img src="./Banner2.0.jpg" alt="DevOps Portfolio" width="100%" />
 </p>
 
 <h2 align="center">Infrastructure by Design. Automation by Default.</h2>
