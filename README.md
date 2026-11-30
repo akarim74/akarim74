@@ -127,7 +127,7 @@ Building an automated container deployment on AWS ECS, integrating Infrastructur
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdikarimreg/)
 
 ---
 
