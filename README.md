@@ -2,7 +2,7 @@
 
 # Hi, I'm Abdikarim
 
-Aspiring DevOps engineer focused on cloud infrastructure, automation and containerisation.
+DevOps engineer focused on cloud infrastructure, automation and containerisation.
 
 **Infrastructure by Design. Automation by Default.**
 
