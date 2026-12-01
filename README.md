@@ -1,128 +1,29 @@
-<p align="center">
-  <img src="./Banner%202.0.jpeg" alt="All Things DevOps Banner" width="100%" />
-</p>
+<p align="center"><img src="https://raw.githubusercontent.com/akarim74/akarim74/main/Banner%202.0.jpeg" alt="Abdikarim DevOps banner" width="100%"></p>
 
-<h2 align="center">Infrastructure by Design. Automation by Default.</h2>
+# Hi, I'm Abdikarim
 
-# Hi, I'm Abdikarim 👋
+Aspiring DevOps engineer focused on cloud infrastructure, automation and containerisation.
 
-**Cloud Infrastructure | DevOps | Automation**
+**Infrastructure by Design. Automation by Default.**
 
-Focused on building secure, scalable and maintainable infrastructure through cloud technologies, containerisation and automation.
+[Portfolio](https://portfolio.akregal.com) | [LinkedIn](https://www.linkedin.com/in/abdikarimreg/)
 
-My projects demonstrate practical implementations of DevOps principles, with an emphasis on infrastructure design, security, reliability and troubleshooting.
+## Technical skills
 
-[![Visit my portfolio](https://img.shields.io/badge/Visit_my_portfolio-6C3CE1?style=flat&logo=googlechrome&logoColor=white)](https://portfolio.akregal.com)
+AWS · Terraform · Linux · Docker · Kubernetes · Git · GitHub Actions · Bash · Networking
 
----
+## Featured projects
 
-## 🛠️ Technical Stack
+| Project | Overview |
+| --- | --- |
+| [Terraform: Automated EC2 Deployment with Cloud-init](https://github.com/akarim74/terraform-ec2-cloud-init) | Provisioned AWS networking and EC2 with Terraform, then automatically installed NGINX and deployed a branded webpage using cloud-init. |
+| [TrackCount: Multi-Container Application](https://github.com/akarim74/trackcount) | Multi-container Flask application with NGINX load balancing and persistent Redis storage. |
+| [Serverless Student Registration API](https://github.com/akarim74/aws-serverless-registration-api) | REST API integrating API Gateway, Lambda and DynamoDB with scoped IAM permissions and CloudWatch logging. |
+| [AWS Portfolio Website](https://github.com/akarim74/aws-portfolio-website) | Static website delivered through CloudFront with custom DNS and HTTPS using Route 53 and ACM. |
 
-### Cloud & Infrastructure
+## Current focus
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-333333?style=flat)
-
-### Containerisation & Networking
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat)
-![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat)
-![NGINX](https://img.shields.io/badge/NGINX-009639?style=flat&logo=nginx&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-333333?style=flat&logo=flask&logoColor=white)
-
-### Automation & Version Control
-
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### [Terraform - Automated WordPress Deployment on AWS](https://github.com/akarim74/terraform-wordpress-aws)
-
-**Terraform | AWS | EC2 | VPC | Linux | Bash**
-
-Infrastructure as Code project demonstrating automated provisioning of AWS infrastructure and deployment of a WordPress application.
-
-- Declarative infrastructure provisioning using Terraform.
-- Custom VPC, subnet and routing configuration.
-- Network access control using security groups.
-- Automated WordPress and database configuration.
-- Infrastructure dependency management and troubleshooting.
-
----
-
-### [TrackCount - Multi-Container Application](https://github.com/akarim74/trackcount)
-
-**Docker | Docker Compose | Flask | Redis | NGINX**
-
-Multi-container application featuring an NGINX reverse proxy, three Flask application replicas and a shared Redis data store.
-
-- Multi-container deployment using Docker Compose.
-- Reverse proxying and load balancing.
-- Persistent data storage using Docker volumes.
-- Container networking and service discovery.
-- Container build configuration troubleshooting.
-
----
-
-### [Serverless Student Registration API](https://github.com/akarim74/aws-serverless-registration-api)
-
-**AWS | API Gateway | Lambda | DynamoDB | IAM | CloudWatch**
-
-Serverless REST API designed to process and persist student registration data without managing underlying server infrastructure.
-
-- REST API integration with AWS Lambda.
-- Persistent data storage using DynamoDB.
-- Least-privilege IAM permissions.
-- Error handling and CloudWatch logging.
-- API endpoint testing and validation.
-
----
-
-### [AWS Portfolio Website](https://github.com/akarim74/aws-portfolio-website)
-
-**AWS | S3 | CloudFront | Route 53 | ACM**
-
-Cloud-hosted DevOps portfolio featuring global content delivery, custom DNS and HTTPS.
-
-- Static website hosting using Amazon S3.
-- Global content delivery through CloudFront.
-- Custom subdomain delegation using Route 53.
-- TLS certificate management using ACM.
-- CDN caching and content delivery troubleshooting.
-
-**Live deployment:** [portfolio.akregal.com](https://portfolio.akregal.com)
-
----
-
-## ⚙️ Currently Building
-
-### AWS ECS - End-to-End Container Deployment
-
-**AWS ECS | Docker | Terraform | CI/CD**
-
-Building an automated container deployment on AWS ECS, integrating Infrastructure as Code, CI/CD pipelines, HTTPS and custom DNS.
-
-**Status:** In progress
-
----
-
-## 📚 Engineering Principles
-
-- Infrastructure as Code
-- Automation over repetitive manual processes
-- Security and least-privilege access
-- Reliability and maintainability
-- Root cause analysis and troubleshooting
-- Comprehensive technical documentation
-
----
+AWS ECS container deployment using Docker, Terraform and CI/CD.
 
 ## 🌐 Connect With Me
 
