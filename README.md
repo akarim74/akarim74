@@ -4,8 +4,6 @@
 
 DevOps engineer focused on cloud infrastructure, automation and containerisation.
 
-**Infrastructure by Design. Automation by Default.**
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-6C3CE1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.akregal.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdikarimreg/)
 
 ## 🛠️ Technical Skills
